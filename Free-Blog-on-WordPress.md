@@ -51,7 +51,7 @@ Without completing the site setup, a user cannot run their blog or website effec
 |5|Get the WordPress app (optional)|
 |6|Launch your site|
 
-After completing the first three steps from the above list, edit the **menu site**. follow the below steps
+After completing the first three steps from the above list, edit the **menu site**. 
 
 ## Edit Menu Site
 Menu sites are the pages you want to keep in the front of your home page. So that the site navigation gets easy. 
@@ -67,10 +67,10 @@ Go to pages > add new pages according to your preferences. Check the below pictu
 
 ![ADD](https://github.com/jyoti8500/Assignment-5/blob/main/step%2015%20ADD%20A%20PAGE.jpg)
 
-If you do not require any page you can delete it by following the below steps :+1: 
+If you do not require any page you can delete it by following the below steps: 
+ 
+* Click on the three dots given on the right side of the screen for every pre-exited page.
 
-* Click on the page you want to delete
-* Click the three dots given on the right side of the screen for every pre-exited page.
 * Select trash to delete the page.
 
 * Now you can see your added pages under published ones. See the picture below for easy reference.
@@ -91,7 +91,8 @@ Click on **Launch your site**
 
 ![launch the site](https://github.com/jyoti8500/Assignment-5/blob/main/step%2017%20LAUNCH%20YOUR%20SITE.jpg)
 
-* Skip purchase
+* **Skip purchase**
+
 WordPress will show suggestions for paid domains with monthly or yearly plans. To get started with a free site click on **skip purchase**.
 
 ![skip purchase](https://github.com/jyoti8500/Assignment-5/blob/main/SKIP%20PURCHASE.jpg)
